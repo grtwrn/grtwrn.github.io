@@ -145,6 +145,22 @@
       ]
     },
     {
+      "slug": "karaoke-language-learning",
+      "title": "Karaoke Language Learning",
+      "summary": "Learning a language by singing along to songs, karaoke style.",
+      "body": [
+        "A tool for learning a new language by singing along to songs, karaoke style.",
+        "Paste lyrics, or attach a YouTube video and set clip timings for each stanza. Practice one stanza at a time, then record yourself singing it.",
+        "Live at https://language-karaoke.fly.dev."
+      ],
+      "context": "2026",
+      "status": "Prototype",
+      "tags": [
+        "language learning",
+        "music"
+      ]
+    },
+    {
       "slug": "video-journal",
       "title": "Video Journal",
       "summary": "A short nightly video journal: talk to the camera for a few minutes, with no editing and no correcting yourself.",
