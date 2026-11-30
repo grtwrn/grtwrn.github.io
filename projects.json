@@ -489,6 +489,11 @@
         {
           "src": "images/quadcopter-v1.jpg",
           "alt": "The first version: a red and orange printed frame next to the RC transmitter."
+        },
+        {
+          "src": "images/quadcopter-v1-motor-test.jpg",
+          "video": "images/quadcopter-v1-motor-test.mp4",
+          "alt": "The first version on a bench test with the RC transmitter, before the propellers went on."
         }
       ],
       "context": "Penn Yan Academy engineering club · 2017–2018",
