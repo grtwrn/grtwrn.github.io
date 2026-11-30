@@ -2,7 +2,7 @@
   "featured": [
     "stovedetector",
     "the-louis",
-    "yale-shuttle",
+    "karaoke-language-learning",
     "ucg-asset-map"
   ],
   "projects": [
@@ -58,9 +58,10 @@
       "title": "The Louis: MIDI Trumpet",
       "image": "images/the-louis-front.jpg",
       "imagePosition": "50% 50%",
-      "summary": "An affordable MIDI trumpet built to look, feel and sound like the real thing, for under $150 in parts.",
+      "summary": "An affordable alternative to a real trumpet, under $150 in parts, built to make learning brass accessible to low-income students.",
       "body": [
-        "An affordable MIDI trumpet built to look, feel and sound like the real thing, so remote-learning students could practice without the cost or noise of an actual trumpet.",
+        "An affordable alternative to a real trumpet, built to make learning brass accessible to students from low-income families. Not every school can send an instrument home, and many families cannot afford to buy one, so cost alone keeps students from practicing. Remote learning in 2021 made that gap wider, which prompted the project.",
+        "The Louis is a MIDI trumpet made to look, feel and sound like the real thing. A student can practice on it at home, through headphones, without the price or the noise of an actual trumpet.",
         "Real valve springs and mouthpiece, a 3D-printed body, an I2S mic reading the mouthpiece buzz, valve sensors, and a Raspberry Pi + Teensy for signal processing, all for under $150 in parts.",
         "Inspired by David Baylies' <a href=\"https://www.openstella.com/\">Stella electronic trumpet</a>. Our note-detection code builds on his <a href=\"https://github.com/dbaylies/Stella\">open-source Stella code</a>, and David advised us directly during development.",
         "Senior capstone at Brown (ENGN 1001), April 2021.",
@@ -150,9 +151,10 @@
       "image": "images/karaoke-hero.jpg",
       "tileImage": "images/karaoke.jpg",
       "imagePosition": "50% 40%",
-      "summary": "Learn a song in another language one line at a time: paste a YouTube link and every line becomes its own clip, with the pronunciation written under the lyrics.",
+      "summary": "Learn a song in another language one line at a time, with the pronunciation under the lyrics. I used it to learn a full song in Mandarin.",
       "body": [
-        "A tool for learning a new language by singing along to songs, karaoke style. Paste a YouTube link and it finds the song's lyrics, lines them up with the video, and cuts the song into one clip per line. Play a line, read how it is pronounced, sing it back, and record yourself.",
+        "I learn pronunciation best by listening and repeating what I hear. Songs are a natural and engaging way to listen and repeat, but a whole song is daunting to learn, and I got overwhelmed because it goes too fast. I slowed it down so I could learn bit by bit, and within a few weeks, I learned a full song in Mandarin! I was finally ready for a second chance at the karaoke bar with my wife, and I could show off my new skills. Amazingly, a year later I can still sing this one song in my head. Though my language progress has slowed, this song has stuck with me!",
+        "This is the tool I built for that. Paste a YouTube link and it finds the song's lyrics, lines them up with the video, and cuts the song into one clip per line. Play a line, read how it is pronounced, sing it back, and record yourself.",
         "The pronunciation sits directly under the words: pinyin with tone marks under each Chinese character, romanization under each Korean word. A switch regroups the lines into stanzas for longer runs.",
         "A Next.js app with a Postgres database on Fly.io. Lyrics and line timings come from the open LRCLIB database, matched to the video by its title and length, so adding a song takes about five seconds and uses no paid services. The home page has an example song to try without an account."
       ],
