@@ -147,17 +147,41 @@
     {
       "slug": "karaoke-language-learning",
       "title": "Karaoke Language Learning",
-      "summary": "Learning a language by singing along to songs, karaoke style.",
+      "image": "images/karaoke-hero.jpg",
+      "tileImage": "images/karaoke.jpg",
+      "imagePosition": "50% 40%",
+      "summary": "Learn a song in another language one line at a time: paste a YouTube link and every line becomes its own clip, with the pronunciation written under the lyrics.",
       "body": [
-        "A tool for learning a new language by singing along to songs, karaoke style.",
-        "Paste lyrics, or attach a YouTube video and set clip timings for each stanza. Practice one stanza at a time, then record yourself singing it.",
-        "Live at https://language-karaoke.fly.dev."
+        "A tool for learning a new language by singing along to songs, karaoke style. Paste a YouTube link and it finds the song's lyrics, lines them up with the video, and cuts the song into one clip per line. Play a line, read how it is pronounced, sing it back, and record yourself.",
+        "The pronunciation sits directly under the words: pinyin with tone marks under each Chinese character, romanization under each Korean word. A switch regroups the lines into stanzas for longer runs.",
+        "A Next.js app with a Postgres database on Fly.io. Lyrics and line timings come from the open LRCLIB database, matched to the video by its title and length, so adding a song takes about five seconds and uses no paid services. The home page has an example song to try without an account."
+      ],
+      "screenshots": [
+        {
+          "src": "images/karaoke-landing.png",
+          "alt": "Home page on a phone: a short introduction, then the example song with its YouTube video ready to play."
+        },
+        {
+          "src": "images/karaoke-lines.png",
+          "alt": "Practice view on a phone: each line of the song in large Chinese characters with its pinyin underneath, and Play and Restart buttons for that line's clip."
+        }
+      ],
+      "links": [
+        {
+          "label": "language-karaoke.fly.dev",
+          "url": "https://language-karaoke.fly.dev"
+        },
+        {
+          "label": "Source on GitHub",
+          "url": "https://github.com/grtwrn/language-karaoke"
+        }
       ],
       "context": "2026",
       "status": "Prototype",
       "tags": [
         "language learning",
-        "music"
+        "music",
+        "software"
       ]
     },
     {

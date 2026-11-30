@@ -19,16 +19,16 @@
   </nav>
 </header>
 
-<div class="project-hero tile-head-glyph" style="background: #7a6a48;"><span>KL</span></div>
+<div class="project-hero" style="background-image: url('../images/karaoke-hero.jpg'); background-position: 50% 40%;"></div>
 <main class="project-page">
   <aside class="sidebar">
     <a class="back" href="../index.html#projects">&lsaquo; Projects</a>
     <hr>
-    <ul class="project-facts"><li>2026</li><li>Status: Prototype</li><li>#language learning #music</li></ul>
+    <ul class="project-facts"><li>2026</li><li>Status: Prototype</li><li><a href="https://language-karaoke.fly.dev">language-karaoke.fly.dev</a></li><li><a href="https://github.com/grtwrn/language-karaoke">Source on GitHub</a></li><li>#language learning #music #software</li></ul>
   </aside>
   <article>
     <h1>Karaoke Language Learning</h1>
-    <p>A tool for learning a new language by singing along to songs, karaoke style.</p><p>Paste lyrics, or attach a YouTube video and set clip timings for each stanza. Practice one stanza at a time, then record yourself singing it.</p><p>Live at https://language-karaoke.fly.dev.</p>
+    <p>A tool for learning a new language by singing along to songs, karaoke style. Paste a YouTube link and it finds the song's lyrics, lines them up with the video, and cuts the song into one clip per line. Play a line, read how it is pronounced, sing it back, and record yourself.</p><p>The pronunciation sits directly under the words: pinyin with tone marks under each Chinese character, romanization under each Korean word. A switch regroups the lines into stanzas for longer runs.</p><p>A Next.js app with a Postgres database on Fly.io. Lyrics and line timings come from the open LRCLIB database, matched to the video by its title and length, so adding a song takes about five seconds and uses no paid services. The home page has an example song to try without an account.</p><figure class="project-shot"><img src="../images/karaoke-landing.png" alt="Home page on a phone: a short introduction, then the example song with its YouTube video ready to play."></figure><figure class="project-shot"><img src="../images/karaoke-lines.png" alt="Practice view on a phone: each line of the song in large Chinese characters with its pinyin underneath, and Play and Restart buttons for that line&#x27;s clip."></figure>
   </article>
 </main>
 <footer class="site-footer">&copy; 2026 Garrett Warren</footer>
