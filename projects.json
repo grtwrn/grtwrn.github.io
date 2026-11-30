@@ -559,6 +559,32 @@
       ]
     },
     {
+      "slug": "vex-rc-car",
+      "title": "VEX RC Car",
+      "image": "images/vex-rc-car.jpg",
+      "imagePosition": "50% 50%",
+      "summary": "A three-wheeled RC car built from VEX parts in high school, with a half-speed button for corners and a headlight that turns itself on in the dark.",
+      "body": [
+        "A three-wheeled RC car built from VEX parts in high school, with a half-speed button for corners and a headlight that turns itself on in the dark.",
+        "I wrote the RC control code. One button on the controller cut the drive to half speed, which gave me finer control going around corners. I also swapped the stock VEX gears for the high-speed set.",
+        "The headlight sits on a 3D-printed stand. The first stands were PLA and kept snapping off in crashes, so I reprinted the stand in NinjaFlex, which bends on impact and springs back.",
+        "A light sensor switches the headlight on when it gets dark, so when the car drove under a bridge it lit up, like automatic headlights on a real car."
+      ],
+      "context": "High school · 2016",
+      "status": "Built",
+      "tags": [
+        "robotics",
+        "3D printing",
+        "hardware"
+      ],
+      "screenshots": [
+        {
+          "src": "images/vex-rc-car-front.jpg",
+          "alt": "The car from the front: an omni wheel in a white fork, the VEX controller on a metal chassis, and the headlight on its stand at one corner."
+        }
+      ]
+    },
+    {
       "slug": "balsa-bridge",
       "title": "Balsa Bridge",
       "image": "images/balsa-bridge-broken.jpg",
