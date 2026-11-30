@@ -152,6 +152,11 @@
       "tileImage": "images/karaoke.jpg",
       "imagePosition": "50% 40%",
       "summary": "Learn a song in another language one line at a time, with the pronunciation under the lyrics. I used it to learn a full song in Mandarin.",
+      "cta": {
+        "label": "Try it",
+        "url": "https://language-karaoke.fly.dev",
+        "note": "Opens an example song. No account needed."
+      },
       "body": [
         "I learn pronunciation best by listening and repeating what I hear. Songs are a natural and engaging way to listen and repeat, but a whole song is daunting to learn, and I got overwhelmed because it goes too fast. I slowed it down so I could learn bit by bit, and within a few weeks, I learned a full song in Mandarin! I was finally ready for a second chance at the karaoke bar with my wife, and I could show off my new skills. Amazingly, a year later I can still sing this one song in my head. Though my language progress has slowed, this song has stuck with me!",
         "This is the tool I built for that. Paste a YouTube link and it finds the song's lyrics, lines them up with the video, and cuts the song into one clip per line. Play a line, read how it is pronounced, sing it back, and record yourself.",

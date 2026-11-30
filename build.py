@@ -256,6 +256,13 @@ def build_project(p):
     if p.get("tags"):
         facts.append(tags_html(p["tags"]))
     facts_html = "".join(f"<li>{f}</li>" for f in facts)
+    # Optional big button under the title: "cta": {"label", "url", "note"?} in projects.json.
+    cta = ""
+    if p.get("cta"):
+        c = p["cta"]
+        note = f'<span class="cta-note">{escape(c["note"])}</span>' if c.get("note") else ""
+        cta = (f'<div class="project-cta"><a class="cta-button" href="{escape(c["url"])}">{escape(c["label"])}'
+               f' <span aria-hidden="true">&rarr;</span></a>{note}</div>')
     body = f"""
 {hero}
 <main class="project-page">
@@ -265,7 +272,7 @@ def build_project(p):
     <ul class="project-facts">{facts_html}</ul>
   </aside>
   <article>
-    <h1>{escape(p['title'])}</h1>
+    <h1>{escape(p['title'])}</h1>{cta}
     {paras}
   </article>
 </main>"""

@@ -385,6 +385,36 @@ html { scroll-behavior: smooth; }
   line-height: 1.45;
 }
 
+/* Optional call to action under a project's title ("cta" in projects.json). */
+.project-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+  margin: 0 0 32px;
+}
+
+.cta-button {
+  display: inline-block;
+  padding: 20px 44px;
+  border-radius: 4px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1;
+  text-align: center;
+  text-decoration: none;
+}
+
+.cta-button:hover { background: var(--ink); color: #fff; }
+.cta-button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.cta-note { font-size: 16px; line-height: 1.35; color: #6b6b6b; }
+
+@media (max-width: 480px) {
+  .cta-button { width: 100%; }
+}
+
 .todo {
   color: var(--grey);
   font-style: italic;
