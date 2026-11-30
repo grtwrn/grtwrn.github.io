@@ -468,6 +468,37 @@
       ]
     },
     {
+      "slug": "arch-bridge",
+      "title": "Arch Bridge",
+      "image": "images/arch-bridge.jpg",
+      "imagePosition": "50% 45%",
+      "summary": "A wooden truss arch bridge, worked out first in cardboard and CAD, with the deck hung from the arches on cords.",
+      "body": [
+        "A wooden truss arch bridge, worked out first in cardboard and CAD, with the deck hung from the arches on cords.",
+        "I mocked up the truss geometry in cardboard, modeled the arch in CAD, then built it from plywood members bolted together with metal brackets. Blue cords hang the deck from the two arches."
+      ],
+      "screenshots": [
+        {
+          "src": "images/arch-bridge-cardboard.jpg",
+          "alt": "Cardboard mockup of the truss pieces laid out on a cutting mat."
+        },
+        {
+          "src": "images/arch-bridge-cad.jpg",
+          "alt": "The arch modeled in CAD on a laptop screen."
+        },
+        {
+          "src": "images/arch-bridge-front.jpg",
+          "alt": "The finished bridge from the front: two plywood arches with the deck hanging on blue cords."
+        }
+      ],
+      "context": "Fall 2017",
+      "status": "Built",
+      "tags": [
+        "mechanical",
+        "CAD"
+      ]
+    },
+    {
       "slug": "quadcopter",
       "title": "Quadcopter",
       "image": "images/quadcopter.jpg",
@@ -475,7 +506,7 @@
       "summary": "A quadcopter built from scratch on a frame I designed and 3D-printed, funded by a grant I won for my high school's engineering club.",
       "body": [
         "A quadcopter built from scratch for the Penn Yan Academy engineering club. I won a grant from the school to buy the parts (motors, speed controllers, flight electronics), then designed and 3D-printed the frame myself.",
-        "The first version (2017) was flown with an RC transmitter; the second (2018) has a white printed frame with landing legs, topped with a green octopus."
+        "The first version was flown with an RC transmitter; the second has a white printed frame with landing legs, topped with a green octopus."
       ],
       "screenshots": [
         {
@@ -496,7 +527,7 @@
           "alt": "The first version on a bench test with the RC transmitter, before the propellers went on."
         }
       ],
-      "context": "Penn Yan Academy engineering club · 2017–2018",
+      "context": "Penn Yan Academy engineering club · spring 2017",
       "status": "Built",
       "tags": [
         "drones",
@@ -530,37 +561,6 @@
       ],
       "tags": [
         "mechanical"
-      ]
-    },
-    {
-      "slug": "arch-bridge",
-      "title": "Arch Bridge",
-      "image": "images/arch-bridge.jpg",
-      "imagePosition": "50% 45%",
-      "summary": "A wooden truss arch bridge, worked out first in cardboard and CAD, with the deck hung from the arches on cords.",
-      "body": [
-        "A wooden truss arch bridge, worked out first in cardboard and CAD, with the deck hung from the arches on cords.",
-        "I mocked up the truss geometry in cardboard, modeled the arch in CAD, then built it from plywood members bolted together with metal brackets. Blue cords hang the deck from the two arches."
-      ],
-      "screenshots": [
-        {
-          "src": "images/arch-bridge-cardboard.jpg",
-          "alt": "Cardboard mockup of the truss pieces laid out on a cutting mat."
-        },
-        {
-          "src": "images/arch-bridge-cad.jpg",
-          "alt": "The arch modeled in CAD on a laptop screen."
-        },
-        {
-          "src": "images/arch-bridge-front.jpg",
-          "alt": "The finished bridge from the front: two plywood arches with the deck hanging on blue cords."
-        }
-      ],
-      "context": "2017",
-      "status": "Built",
-      "tags": [
-        "mechanical",
-        "CAD"
       ]
     },
     {
