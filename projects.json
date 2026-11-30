@@ -154,7 +154,7 @@
       "summary": "Learn a song in another language one line at a time, with the pronunciation under the lyrics. I used it to learn a full song in Mandarin.",
       "cta": {
         "label": "Try it",
-        "url": "https://language-karaoke.fly.dev",
+        "url": "https://language-karaoke.fly.dev/example",
         "note": "Opens an example song. No account needed."
       },
       "body": [
