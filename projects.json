@@ -287,31 +287,6 @@
       ]
     },
     {
-      "slug": "agent-dashboard",
-      "title": "Agent Dashboard",
-      "image": "images/agent-dashboard-demo.png",
-      "imagePosition": "50% 0%",
-      "summary": "One home base for my AI agents: ask once, it routes to the right specialist, and it only interrupts me when an agent needs me.",
-      "body": [
-        "A private home base for the AI agents that help run my projects (built on OpenClaw). I type a request once and it goes to the right specialist: a local embedding model matches it against each agent's profile, with an LLM router as the fallback. Conversations are grouped by project, live work streams in as it happens, and anything an agent is blocked on (an approval, a question) lands in one Inbox, kept separate from the to-do list, so nothing nags unless it needs me.",
-        "A nightly cleanup asks each idle chat's agent to save what mattered before the chat is archived.",
-        "Plain Node and vanilla JS with no dependencies or build step. It runs locally only and talks to the OpenClaw Gateway over its WebSocket protocol with least-privilege access."
-      ],
-      "screenshots": [
-        {
-          "src": "images/agent-dashboard-demo.png",
-          "alt": "Home: one 'What would you like to work on?' box that auto-picks an agent, with five chats open side by side in named sections, each showing a one-line summary of the agent's latest reply. (Demo data.)"
-        }
-      ],
-      "context": "2026",
-      "status": "In daily use",
-      "tags": [
-        "AI agents",
-        "productivity",
-        "software"
-      ]
-    },
-    {
       "slug": "amplify-the-good",
       "title": "Amplify the Good",
       "summary": "Short-form sermon clips for social media, from two New Haven congregations, picked and cut by a pipeline I approve from my phone.",
