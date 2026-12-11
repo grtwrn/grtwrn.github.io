@@ -15,7 +15,8 @@
       "summary": "A sensor that notices when a stove has been left on and unattended, and sounds an alert before it becomes a fire.",
       "body": [
         "A sensor that notices when a stove has been left on and unattended, and sounds an alert before it becomes a fire. Started as a personal safety fix (formerly \"KitchenEye\"); now a hardware startup heading into its first pilot homes.",
-        "Custom carrier board, Wi-Fi alerts, and a pre-pilot FCC compliance process I'm running myself."
+        "Custom carrier board, Wi-Fi alerts, and a pre-pilot FCC compliance process I'm running myself.",
+        "The firmware and hardware design are open source."
       ],
       "screenshots": [
         {
@@ -43,6 +44,10 @@
         {
           "label": "stovedetector.com",
           "url": "https://stovedetector.com"
+        },
+        {
+          "label": "Source on GitHub",
+          "url": "https://github.com/StoveDetector/stovedetector"
         }
       ],
       "context": "Founder · 2026",
