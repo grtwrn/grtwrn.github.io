@@ -227,6 +227,7 @@
         "note": "Opens the feed. No account needed."
       },
       "body": [
+        "Reading through research papers can be particularly challenging with ADHD, this project lowers the barrier to activated interest.",
         "Research papers are slow to skim. The title rarely says what was found, and the abstract makes you read a paragraph of background first. This turns a field's literature into a feed you scroll one card at a time. Each card leads with the key finding in plain language, then one line on what the researchers did, then the title and authors.",
         "The papers are the 584 in Daniel Epstein's <a href=\"https://personal-informatics.depstein.net/\">Personal Informatics Literature Browser</a>, a tagged collection of self-tracking research from 2010 to 2022. Filter by topic such as sleep, mental health or physical activity, by year, venue or type of contribution, or search across titles, authors and abstracts. Save papers to a reading list and export it as BibTeX or Markdown.",
         "A React and TypeScript app built with Vite. Abstracts and citation counts come from OpenAlex and Semantic Scholar. Findings are written in plain language for a first set of papers and pulled from the abstract for the rest, with more being rewritten over time."
