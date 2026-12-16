@@ -120,10 +120,35 @@
     {
       "slug": "future-you-affect-extension",
       "title": "Future You: Affect Extension",
+      "image": "images/future-you-affect-hero.jpg",
+      "tileImage": "images/future-you-affect.jpg",
+      "imagePosition": "0% 50%",
       "summary": "A sensing plugin for MIT Media Lab's Future You that reads how you answer (face and voice), not just what you type.",
       "body": [
-        "A sensing plugin for MIT Media Lab's <em>Future You</em>, where people talk with an AI simulation of their older self. Future You builds that persona only from what you type. The extension also watches <em>how</em> you answer: face (MediaPipe blendshapes) and voice (pitch, loudness, pauses). The output is an affect profile and a persona prompt, so the future-self conversation knows which topics made you tense, energised, hesitant or calm.",
-        "Every feature is measured against your own 45-second resting baseline. It never outputs emotion labels, and your self-report overrides the sensors when they disagree. All sensing runs locally in the browser."
+        "A sensing plugin for MIT Media Lab's <em>Future You</em>, where people talk with an AI simulation of their older self. Future You builds that persona only from what you type. The extension also watches <em>how</em> you answer: face (MediaPipe blendshapes), voice (pitch, loudness, pauses) and typing rhythm. For each answer, the report shows what you said, how you reacted while saying it, and where the two disagree, for example positive words with a tense face.",
+        "Every feature is measured against your own 30-second resting baseline. It never outputs emotion labels, and your self-report overrides the sensors when they disagree. All sensing runs locally in the browser.",
+        "It comes in two versions that share one sensing core. A Chrome extension sits in a side panel next to the real Future You and only observes: it never changes what you send or what comes back, because Future You is an active research platform. A standalone app asks its own Future You-style questions, and transcribes spoken answers on the device with Whisper.",
+        "Next: sensing during the future-self conversation itself, to track reactions to each reply."
+      ],
+      "screenshots": [
+        {
+          "src": "images/future-you-affect-report.jpg",
+          "alt": "The report in the standalone app: a summary of which topics had words and reaction disagreeing, then one block per answer with the wording's sentiment, the measured reactions such as heart rate above rest and furrowed brows, the self-rating, and a highlighted note where they disagree.",
+          "caption": "The report, shown with a sample session. These answers and sensor readings are test data, not a real person's session.",
+          "wide": true
+        },
+        {
+          "src": "images/future-you-affect-start.jpg",
+          "alt": "The standalone app's first screen: a short explanation, then checkboxes to turn on the camera, microphone and a Bluetooth heart-rate monitor, each one optional.",
+          "caption": "The standalone app's first screen. Every sensor is optional.",
+          "wide": true
+        }
+      ],
+      "links": [
+        {
+          "label": "MIT Media Lab's Future You",
+          "url": "https://futureyou.media.mit.edu/"
+        }
       ],
       "context": "2026",
       "status": "In development",
@@ -256,11 +281,29 @@
     {
       "slug": "video-journal",
       "title": "Video Journal",
+      "image": "images/video-journal-hero.jpg",
+      "tileImage": "images/video-journal.jpg",
+      "imagePosition": "50% 50%",
       "summary": "A short nightly video journal: talk to the camera for a few minutes, with no editing and no correcting yourself.",
       "body": [
         "A short nightly video journal: talk to the camera for a few minutes, with no editing and no correcting yourself, and watch your own story and mood take shape over weeks.",
         "Each night has three steps: tell the day's story to the camera, say a few calming phrases out loud, then rate calm and energy and note one thing you're grateful for.",
-        "Everything stays on the computer. Recordings are transcribed locally with whisper.cpp, and face and voice measurements (smile, speaking pace, long pauses) run in the browser. The journal page charts them next to your own calm and energy ratings, compared only with your own other nights. They are measurements, not emotion labels."
+        "Everything stays on the computer. Recordings are transcribed locally with whisper.cpp, and face and voice measurements (smile, speaking pace, long pauses) run in the browser. The journal page charts them next to your own calm and energy ratings, compared only with your own other nights. They are measurements, not emotion labels.",
+        "Only per-entry averages and a 5-second timeline of the measurements are saved, never camera frames. Each entry is a folder of plain files (the video, a JSON file and the transcript), so the journal outlives the app. The face and voice sensing is adapted from the <a href=\"future-you-affect-extension.html\">Future You: Affect Extension</a>."
+      ],
+      "screenshots": [
+        {
+          "src": "images/video-journal-today.jpg",
+          "alt": "The Today page: the date, a one-line description, the three steps Tell, Anchor and Close, the current streak and a Begin button.",
+          "caption": "The Today page. Begin starts recording right away.",
+          "wide": true
+        },
+        {
+          "src": "images/video-journal-trends.jpg",
+          "alt": "The Journal page: counts of nights, streaks and minutes told, then six small line charts on one shared date axis for calm, energy, smile, speaking pace, long pauses and story length.",
+          "caption": "The Journal page, shown with four weeks of sample data rather than my own entries. Check-in ratings sit above the camera and microphone measurements on the same night axis.",
+          "wide": true
+        }
       ],
       "context": "2026",
       "status": "In development",
