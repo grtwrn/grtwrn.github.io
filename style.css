@@ -385,6 +385,52 @@ html { scroll-behavior: smooth; }
   line-height: 1.45;
 }
 
+.project-details {
+  margin: 26px 0;
+  padding: 14px 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+
+.project-details summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--ink);
+  list-style: none;
+  user-select: none;
+}
+
+.project-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.project-details summary::before {
+  content: "\25B8";
+  font-size: 14px;
+  color: var(--grey);
+  transition: transform 0.15s ease;
+}
+
+.project-details[open] summary::before {
+  transform: rotate(90deg);
+  color: var(--accent);
+}
+
+.project-details summary:hover {
+  color: var(--accent);
+}
+
+.project-page article .project-details p {
+  margin: 14px 0 0;
+  font-size: 17px;
+  line-height: 1.48;
+  color: #4a4a4a;
+}
+
 /* Optional call to action under a project's title ("cta" in projects.json). */
 .project-cta {
   display: flex;

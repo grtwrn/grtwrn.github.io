@@ -226,6 +226,14 @@ def build_index(data):
     (ROOT / "index.html").write_text(page("Garrett Warren", body, ""))
 
 
+def render_body_item(item):
+    if isinstance(item, dict):
+        inner = "".join(f"<p>{p}</p>" for p in item["body"])
+        return (f'<details class="project-details">'
+                f'<summary>{escape(item["summary"])}</summary>{inner}</details>')
+    return f"<p>{item}</p>"
+
+
 def build_project(p):
     prefix = "../"
     if p.get("image"):
@@ -236,7 +244,7 @@ def build_project(p):
     if p.get("placeholder"):
         paras = f'<p class="todo">{PLACEHOLDER}</p>'
     else:
-        paras = "".join(f"<p>{para}</p>" for para in p["body"])
+        paras = "".join(render_body_item(item) for item in p["body"])
         paras += "".join(
             f'<figure class="project-shot{" wide" if img.get("wide") else ""}">'
             + (f'<video src="{prefix}{escape(img["video"])}" poster="{prefix}{escape(img["src"])}" controls muted loop playsinline preload="metadata" aria-label="{escape(img["alt"])}"></video>'
