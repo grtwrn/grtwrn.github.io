@@ -144,6 +144,11 @@
           "wide": true
         }
       ],
+      "cta": {
+        "label": "Try now",
+        "url": "https://future-you-affect.fly.dev",
+        "note": "Runs in your browser with your camera. Nothing is uploaded."
+      },
       "links": [
         {
           "label": "MIT Media Lab's Future You",
