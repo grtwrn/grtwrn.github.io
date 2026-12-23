@@ -228,7 +228,11 @@ def build_index(data):
 
 def render_body_item(item):
     if isinstance(item, dict):
-        inner = "".join(f"<p>{p}</p>" for p in item["body"])
+        if "bullets" in item:
+            heading = f'<p class="list-heading">{item["heading"]}</p>' if item.get("heading") else ""
+            lis = "".join(f"<li>{b}</li>" for b in item["bullets"])
+            return f'{heading}<ul class="project-bullets">{lis}</ul>'
+        inner = "".join(render_body_item(sub) for sub in item["body"])
         return (f'<details class="project-details">'
                 f'<summary>{escape(item["summary"])}</summary>{inner}</details>')
     return f"<p>{item}</p>"

@@ -171,16 +171,40 @@
       "imagePosition": "50% 35%",
       "summary": "A multimodal desk recorder pairing an MLX90640 thermal camera, webcam, mic, screen OCR, and a quick check-in microinteraction.",
       "body": [
-        "A multimodal self-observation setup built to record what happens across my face, voice, and screen during long stretches of focused work — first tested on myself for five days while writing PhD applications. A thermal camera, webcam, microphone, and screen tracker run locally alongside a quick 1–10 check-in <strong>microinteraction</strong> every 5–15 minutes asking how focused and stressed I'm feeling.",
-        "Thermal images show skin and surface temperature, not emotion labels — room warmth, posture, glasses, and a dog climbing into my lap all move the readings — so the sensors sit beside the self-report check-ins rather than trying to replace them.",
-        "<strong>What five days of recording showed (18.7 active hours, 53 check-ins across six PhD applications):</strong> Self-reported focus and stress were uncorrelated (<code>r = -0.06</code>). At the desk, <strong>focus</strong> showed up in posture and stillness rather than absolute skin temperature: sitting upright and squarely framed (<code>r = -0.60</code>) with steady frame-to-frame stillness (<code>r = -0.46</code>) and half as much tab switching (<code>6.7</code> vs. <code>12.1</code> window switches per 5 min). Raw facial temperature spread initially appeared to track <strong>stress</strong> (<code>r = +0.45</code>), but controlling for room warmth and viewing distance washed most of that out.",
-        "<strong>AI-agent waits and context shifts:</strong> Whenever an AI agent ran for more than 30 seconds, I fell into one of two habits: leaning back out of frame hands-off, or ping-ponging across 4–8 tabs and parallel agent threads in 45 seconds. Meanwhile, the biggest shifts came from changing physical context: leaving the desk late at night to keep drafting the same essay remotely from the living room couch nearly doubled my focus (<code>3.3 &rarr; 6.5/10</code>) while lowering stress (<code>6 &rarr; 4</code>), and my dog climbing into my lap cut stress in half (<code>6 &rarr; 3</code>).",
+        "A local desk setup that records my thermal silhouette, webcam, mic, and screen alongside a quick 1–10 check-in <strong>microinteraction</strong> every 5–15 minutes asking how focused and stressed I feel. I ran it on myself for five days while writing PhD applications.",
+        "Thermal cameras measure surface temperature, not emotion labels — room warmth, posture, glasses, and a dog in your lap all shift the numbers — so the sensors sit beside self-report rather than replacing it.",
+        {
+          "heading": "<strong>Five-day takeaways</strong> (18.7 active hours, 53 check-ins across six applications):",
+          "bullets": [
+            "<strong>Focus showed up in posture and stillness</strong> — sitting upright, staying still, and switching tabs half as often.",
+            "<strong>Skin temperature didn't track stress cleanly</strong> — apparent facial heat shifts mostly vanished after controlling for room warmth and distance.",
+            "<strong>AI-agent waits split into two habits</strong> — leaning back hands-off, or rapid tab-hopping across 4–8 windows while waiting.",
+            "<strong>Context shifts beat pushing through fatigue</strong> — moving to the couch late at night nearly doubled my focus, and my dog in my lap cut stress in half."
+          ]
+        },
+        {
+          "summary": "Measurement & analysis details",
+          "body": [
+            {
+              "bullets": [
+                "Self-reported focus and stress were uncorrelated across the week (<code>r = -0.06</code> across 53 answered check-ins).",
+                "At the desk (<code>n = 36</code>), higher focus tracked upright framing (<code>r = -0.60</code> on vertical thermal centroid, <code>p = 0.0001</code>), lower 8 Hz frame-to-frame motion (<code>r = -0.46</code>), and fewer window switches (<code>6.7</code> vs. <code>12.1</code> per 5 min).",
+                "Raw facial temperature spread initially correlated with stress (<code>r = +0.45</code>), but ambient room temperature also drifted across sessions (<code>r = +0.37</code>); partialing out room warmth and face area reduced the scalar thermal effect below significance.",
+                "Leaving the desk late at night to keep drafting the same essay remotely from the living room couch raised mean focus from <code>3.3</code> to <code>6.5/10</code> and lowered stress from <code>6</code> to <code>4</code>; having my dog climb into my lap dropped stress from <code>6</code> to <code>3</code> while doubling lower-frame warm pixels."
+              ]
+            }
+          ]
+        },
         {
           "summary": "Technical details",
           "body": [
-            "Custom firmware on a repurposed StoveDetector board (ESP32-S3 + Melexis MLX90640 32&times;24 infrared array) streams calibrated <code>0.01&deg;C</code> radiometric frames over USB at 8 Hz (528k frames across the five-day run).",
-            "On macOS, a presence-gated recorder synchronizes those raw thermal frames with H.265 webcam and mic segments, low-rate H.265 screen capture with local Apple Vision OCR, and nightly Zstandard thermal archives. To keep the 32&times;24 feed readable live without altering the saved raw data, a native macOS visualizer runs a motion-adaptive temporal filter, a two-pass bilateral spatial filter, and cubic B-spline upscaling.",
-            "Running unattended for a week also surfaced real-world sensor edge cases now filtered in the presence and drift pipeline: masking non-biological heat above <code>38.5&deg;C</code> (a <code>54.7&deg;C</code> coffee mug), gating wakeups on interior chair columns to ignore a morning sun patch on the edge of the desk, and separating remote-desktop sessions from physical desk presence."
+            {
+              "bullets": [
+                "<strong>Hardware:</strong> Custom firmware on a repurposed StoveDetector board (ESP32-S3 + Melexis MLX90640 32&times;24 IR array) streaming calibrated <code>0.01&deg;C</code> frames over USB at 8 Hz (528k frames logged).",
+                "<strong>Recorder &amp; visualizer:</strong> Presence-gated macOS daemon recording H.265 webcam/mic and 2 fps screen segments, Apple Vision OCR window logs, and nightly Zstandard thermal archives, paired with a native visualizer running temporal, bilateral, and cubic B-spline filtering.",
+                "<strong>In-the-wild filters:</strong> Masks non-biological heat above <code>38.5&deg;C</code> (a <code>54.7&deg;C</code> coffee mug), gates wakeups on interior chair columns to ignore a morning sun patch on the desk edge, and separates remote-desktop sessions from physical desk presence."
+              ]
+            }
           ]
         }
       ],

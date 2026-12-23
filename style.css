@@ -385,11 +385,35 @@ html { scroll-behavior: smooth; }
   line-height: 1.45;
 }
 
+.project-page article .list-heading {
+  margin: 26px 0 10px;
+}
+
+.project-bullets {
+  margin: 0 0 24px;
+  padding-left: 22px;
+  font-size: 20px;
+  line-height: 1.42;
+}
+
+.project-bullets li {
+  margin-bottom: 10px;
+}
+
+.project-bullets li:last-child {
+  margin-bottom: 0;
+}
+
 .project-details {
   margin: 26px 0;
   padding: 14px 0;
   border-top: 1px solid var(--rule);
   border-bottom: 1px solid var(--rule);
+}
+
+.project-details + .project-details {
+  margin-top: -26px;
+  border-top: 0;
 }
 
 .project-details summary {
@@ -428,6 +452,13 @@ html { scroll-behavior: smooth; }
   margin: 14px 0 0;
   font-size: 17px;
   line-height: 1.48;
+  color: #4a4a4a;
+}
+
+.project-page article .project-details .project-bullets {
+  margin: 14px 0 4px;
+  font-size: 17px;
+  line-height: 1.46;
   color: #4a4a4a;
 }
 
