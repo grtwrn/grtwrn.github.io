@@ -13,6 +13,10 @@
       "tileImage": "images/stovedetector-black-angle.jpg",
       "imagePosition": "50% 50%",
       "summary": "A sensor that notices when a stove has been left on and unattended, and sounds an alert before it becomes a fire.",
+      "cta": {
+        "label": "Buy now",
+        "url": "https://stovedetector.com/buy"
+      },
       "body": [
         "A sensor that notices when a stove has been left on and unattended, and sounds an alert before it becomes a fire. Started as a personal safety fix (formerly \"KitchenEye\"); now a hardware startup heading into its first pilot homes.",
         "Custom carrier board, Wi-Fi alerts, and a pre-pilot FCC compliance process I'm running myself.",
@@ -51,7 +55,7 @@
         }
       ],
       "context": "Founder · 2026",
-      "status": "Pre-pilot",
+      "status": "Available for purchase",
       "tags": [
         "hardware",
         "safety",
@@ -238,7 +242,7 @@
       "imagePosition": "50% 40%",
       "summary": "Learn a song in another language one line at a time, with the pronunciation under the lyrics. I used it to learn a full song in Mandarin.",
       "cta": {
-        "label": "Try it",
+        "label": "Try now",
         "url": "https://language-karaoke.fly.dev/example",
         "note": "Opens an example song. No account needed."
       },
@@ -284,7 +288,7 @@
       "imagePosition": "50% 50%",
       "summary": "A scrolling feed of research papers on self-tracking, each one boiled down to a one-line finding you can read in a few seconds.",
       "cta": {
-        "label": "Try it",
+        "label": "Try now",
         "url": "https://personal-informatics-paper-feed.fly.dev",
         "note": "Opens the feed. No account needed."
       },

@@ -64,6 +64,11 @@ def tags_html(tags):
 
 def tile(p):
     summary = PLACEHOLDER if p.get("placeholder") else excerpt(p["summary"])
+    cta_html = ""
+    if p.get("cta"):
+        c = p["cta"]
+        cta_html = (f'\n          <div class="tile-cta-wrap"><a class="tile-cta" href="{escape(c["url"])}">'
+                    f'{escape(c["label"])} <span aria-hidden="true">&rarr;</span></a></div>')
     meta = []
     if p.get("context") or p.get("status"):
         meta.append(" · ".join(x for x in (p.get("context"), p.get("status")) if x))
@@ -73,14 +78,14 @@ def tile(p):
         meta.append(tags_html(p["tags"]))
     meta_html = "".join(f"<div>{m}</div>" for m in meta)
     return f"""
-      <a class="tile" id="p-{p['slug']}" href="projects/{p['slug']}.html">
+      <article class="tile" id="p-{p['slug']}">
         {head_html(p, '')}
         <div class="tile-body">
-          <h2 class="tile-title">{escape(p['title'])}</h2>
-          <p class="tile-excerpt">{escape(summary)}</p>
+          <h2 class="tile-title"><a class="tile-link" href="projects/{p['slug']}.html">{escape(p['title'])}</a></h2>
+          <p class="tile-excerpt">{escape(summary)}</p>{cta_html}
           <footer class="tile-meta">{meta_html}</footer>
         </div>
-      </a>"""
+      </article>"""
 
 
 # The contact form (and its nav link) only appear once WEB3FORMS_KEY is set.
