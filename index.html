@@ -246,5 +246,22 @@
 
 </main>
 <footer class="site-footer">&copy; 2026 Garrett Warren</footer>
+<script>
+(() => {
+  try {
+    if (location.hash === "#notrack") localStorage.setItem("notrack", "1");
+    if (location.hash === "#track") localStorage.removeItem("notrack");
+    if (location.hostname !== "grtwrn.github.io" || localStorage.getItem("notrack")) return;
+    const s = sessionStorage;
+    const ref = new URLSearchParams(location.search).get("ref");
+    if (ref) s.setItem("ref", ref);
+    if (!s.getItem("visit")) s.setItem("visit", Math.random().toString(36).slice(2) + Date.now().toString(36));
+    const referrer = document.referrer.startsWith(location.origin) ? "" : document.referrer;
+    navigator.sendBeacon("https://grtwrn-site-visits.fly.dev/hit", JSON.stringify({
+      visit: s.getItem("visit"), path: location.pathname, ref: s.getItem("ref"), referrer
+    }));
+  } catch {}
+})();
+</script>
 </body>
 </html>

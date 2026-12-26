@@ -13,6 +13,9 @@ ROOT = Path(__file__).parent
 # Web3Forms access key: messages go to the inbox it was issued for; no address appears on the site.
 WEB3FORMS_KEY = ""
 GITHUB = "https://github.com/grtwrn"
+# Visit counter (code in ~/projects/site-visits). Empty means no tracking.
+# Tag links you send out, e.g. ?ref=school-name, to see which one a visit came from.
+VISITS_URL = "https://grtwrn-site-visits.fly.dev"
 TAGLINE = "Building tech for neurodivergence, wellbeing, and human connection."
 ABOUT = (
     "I'm a builder. I make devices and tools that help people notice what's "
@@ -124,6 +127,31 @@ def topbar(prefix):
 </header>"""
 
 
+# Opening any page with #notrack stops counting that browser; #track turns it back on.
+VISITS_SCRIPT = """<script>
+(() => {
+  try {
+    if (location.hash === "#notrack") localStorage.setItem("notrack", "1");
+    if (location.hash === "#track") localStorage.removeItem("notrack");
+    if (location.hostname !== "grtwrn.github.io" || localStorage.getItem("notrack")) return;
+    const s = sessionStorage;
+    const ref = new URLSearchParams(location.search).get("ref");
+    if (ref) s.setItem("ref", ref);
+    if (!s.getItem("visit")) s.setItem("visit", Math.random().toString(36).slice(2) + Date.now().toString(36));
+    const referrer = document.referrer.startsWith(location.origin) ? "" : document.referrer;
+    navigator.sendBeacon("VISITS_URL/hit", JSON.stringify({
+      visit: s.getItem("visit"), path: location.pathname, ref: s.getItem("ref"), referrer
+    }));
+  } catch {}
+})();
+</script>
+"""
+
+
+def analytics_html():
+    return VISITS_SCRIPT.replace("VISITS_URL", VISITS_URL) if VISITS_URL else ""
+
+
 def page(title, body, prefix):
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -138,7 +166,7 @@ def page(title, body, prefix):
 {topbar(prefix)}
 {body}
 <footer class="site-footer">&copy; 2026 Garrett Warren</footer>
-</body>
+{analytics_html()}</body>
 </html>
 """
 
